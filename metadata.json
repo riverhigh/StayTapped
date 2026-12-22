@@ -1,0 +1,6 @@
+{
+  "name": "KoraStay OS",
+  "description": "Multi-tenant Hospitality Operating System connecting NFC guest concierge cards with real-time Reception, Kitchen KDS, Bar, Housekeeping, Security, Maintenance, and Owner Admin dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
